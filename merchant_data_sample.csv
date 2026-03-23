@@ -1,0 +1,6 @@
+Merchant_ID,Business_Type,Days_Since_Last_Trans,Support_Tickets_Month,Rehab_Status
+M001,Retail,2,1,Active
+M002,Spaza Shop,18,4,At-Risk
+M003,Cafe,25,0,Pending_Outreach
+M004,Salon,1,0,Active
+M005,Workshop,12,3,Recovered
